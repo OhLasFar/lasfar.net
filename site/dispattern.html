@@ -1,0 +1,70 @@
+  <main class="dp">
+    <section class="dp-hero" id="intro">
+      <div class="dp-grid"></div>
+      <div class="dp-art">
+        <img src="/dispattern-bg.webp" width="3840" height="2160" alt="" fetchpriority="high">
+        <img src="/dispattern.webp" width="3840" height="2160" alt="{{heroAlt}}" fetchpriority="high">
+      </div>
+      <div class="wrap">
+        <div class="dp-intro">
+          <div class="dp-overline"><img src="/dispattern.svg" width="56" height="40" alt="">[[type]]</div>
+          <h1>Dispattern</h1>
+          <h2>[[line1]] <em>[[line2]]</em></h2>
+          <p>[[lead]]</p>
+          <div class="dp-actions">
+            <a class="btn primary" href="https://dispattern.com/" target="_blank" rel="noopener">[[cta]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+            <a class="btn glass" href="#patterns">[[try]] <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap dp-tools" role="navigation" aria-label="{{tools}}">
+      <a href="https://dispattern.com/catalog"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>[[catalog]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      <a href="https://dispattern.com/rankings"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21V11h6v10m0 0V4h6v17m0-6h6v6H3"/></svg>[[ranking]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      <a href="https://dispattern.com/pattern-checker"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z"/></svg>[[checker]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+    </div>
+    <section class="wrap dp-lab reveal" id="patterns">
+      <div>
+        <small class="dp-overline">[[lab]]</small>
+        <h2>[[compare]]</h2>
+        <p>[[body]]</p>
+        <table>
+          <caption>[[caption]]</caption>
+          <thead><tr><th>[[color]]</th><th>[[seed]]</th><th>[[area]]</th></tr></thead>
+          <tbody>
+            <tr data-seed="293"><th scope="row"><button aria-pressed="true" aria-controls="specimen"><i></i>[[purple]]</button></th><td>#293</td><td>{{score293}}</td></tr>
+            <tr data-seed="490"><th scope="row"><button aria-pressed="false" aria-controls="specimen"><i></i>[[blue]]</button></th><td>#490</td><td>{{score490}}</td></tr>
+            <tr data-seed="80"><th scope="row"><button aria-pressed="false" aria-controls="specimen"><i></i>[[gold]]</button></th><td>#80</td><td>{{score80}}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure id="specimen" data-seed="293">
+        <div class="dp-grid"></div>
+        <figcaption>Desert Eagle <span>/</span> Heat Treated</figcaption>
+        <img width="883" height="516" loading="lazy" src="/finish-293.webp" alt="Heat Treated #293 · {{purple}}">
+        <img width="883" height="516" loading="lazy" src="/finish-490.webp" alt="Heat Treated #490 · {{blue}}" hidden>
+        <img width="883" height="516" loading="lazy" src="/finish-80.webp" alt="Heat Treated #80 · {{gold}}" hidden>
+        <div class="dp-inspect">
+          <b aria-live="polite">#293</b>
+          <a href="https://dispattern.com/skin/weapons/DESERT%20EAGLE/DESERT_EAGLE_HEAT_TREATED?pattern=293&amp;view=Front">[[original]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+      </figure>
+    </section>
+    <section class="wrap dp-story reveal">
+      <div><small class="dp-overline">[[date]]</small><h2>[[story]]</h2></div>
+      <div>
+        <p>[[p1]]</p><p>[[p2]]</p>
+        <div class="dp-actions">
+          <a href="https://dispattern.com/blog/the-story-of-dispattern">[[readStory]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          <a href="https://dispattern.com/recent-patterns">[[community]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap dp-end">
+      <div><a class="btn primary" href="https://dispattern.com/">[[cta]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><p>[[independent]]</p></div>
+      <div><small>[[other]]</small>
+        <a href="/{{lang}}/pixtray">PixTray <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        <a href="/{{lang}}/zonelock">ZoneLock <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </section>
+  </main>

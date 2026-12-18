@@ -1,0 +1,18 @@
+<svg viewBox="0 0 520 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0h26" stroke="#fff" opacity=".13" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#4b91ff" stop-opacity=".52"/><stop offset="1" stop-color="#4b91ff" stop-opacity=".05"/></radialGradient>
+    <linearGradient id="accent" x2=".6" y2="1"><stop stop-color="#94eaff"/><stop offset="1" stop-color="#1444bf"/></linearGradient>
+    <clipPath id="panel"><rect x="-120" y="-65" width="240" height="130" rx="10"/></clipPath>
+  </defs>
+  <rect width="520" height="280" fill="#0b0f19"/>
+  <rect width="520" height="280" fill="url(#glow)"/>
+  <rect width="520" height="280" fill="url(#grid)"/>
+  <g transform="translate(260,138) rotate(-9) skewX(-9)">
+  <rect x="-90" y="-71" width="224" height="132" rx="12" fill="#10284e" stroke="#74baff" opacity=".75"/>
+  <rect x="-121" y="-50" width="224" height="132" rx="12" fill="#191e35" stroke="#8bcbff" stroke-width="1.3"/>
+  <rect x="-114" y="-43" width="117" height="118" rx="7" fill="url(#accent)"/>
+  <g fill="#233960" stroke="#497cb6"><rect x="10" y="-43" width="86" height="55" rx="7"/><rect x="10" y="20" width="86" height="55" rx="7"/></g>
+  <path stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M-36 -4v13m0-13h-13m-26 40V23m0 13h13M-36-4l-39 40"/>
+</g>
+</svg>

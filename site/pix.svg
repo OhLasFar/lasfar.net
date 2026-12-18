@@ -1,0 +1,22 @@
+<svg viewBox="0 0 520 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0h26" stroke="#fff" opacity=".13" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#a265f2" stop-opacity=".52"/><stop offset="1" stop-color="#a265f2" stop-opacity=".05"/></radialGradient>
+    <linearGradient id="accent" x2=".6" y2="1"><stop stop-color="#efa7ff"/><stop offset="1" stop-color="#6332c1"/></linearGradient>
+    <clipPath id="panel"><rect x="-120" y="-65" width="240" height="130" rx="10"/></clipPath>
+  </defs>
+  <rect width="520" height="280" fill="#0b0f19"/>
+  <rect width="520" height="280" fill="url(#glow)"/>
+  <rect width="520" height="280" fill="url(#grid)"/>
+  <g transform="translate(260 140)">
+  <rect x="-95" y="-69" width="190" height="138" rx="13" fill="#30195b" stroke="#ac87ea" transform="rotate(-15)"/>
+  <rect x="-95" y="-69" width="190" height="138" rx="13" fill="#332254" stroke="#ae93ed" transform="rotate(12)"/>
+  <rect x="-98" y="-71" width="196" height="142" rx="12" fill="#120e20" stroke="#e9ceff"/>
+  <rect x="-90" y="-63" width="180" height="126" rx="6" fill="url(#accent)"/>
+  <circle cx="35" cy="-18" r="20" fill="#fbd7ff"/>
+  <path d="M-90 10l32-18 28 27 40-23 44 26 36-16V58q0 5-6 5H-84q-6 0-6-5Z" fill="#5e35a5"/>
+  <path d="M-90 32l54-14 38 18 62-23 26 13V58q0 5-6 5H-84q-6 0-6-5Z" fill="#241849"/>
+  <path fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 4" d="M-54-40H57v72H-54z"/>
+  <path fill="white" d="M53 23l38 24-17 3-9 16z"/>
+</g>
+</svg>

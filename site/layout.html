@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="{{lang}}" data-scene="moon" data-page="{{slug}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{desc}}">
+  <meta name="theme-color" content="#06090e">
+  <meta property="og:locale" content="{{ogLocale}}">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{desc}}">
+  <meta property="og:image" content="https://lasfar.net/{{shareImage}}">
+  <meta property="og:url" content="https://lasfar.net/{{lang}}{{path}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://lasfar.net/{{lang}}{{path}}">
+  <link rel="alternate" hreflang="fr" href="https://lasfar.net/fr{{path}}">
+  <link rel="alternate" hreflang="en" href="https://lasfar.net/en{{path}}">
+  <link rel="alternate" hreflang="x-default" href="https://lasfar.net{{fallback}}">
+  <link rel="icon" href="/lf.svg">
+  <link rel="preload" href="/{{art}}.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <!--meta-->
+  <script type="application/json" id="messages">/*dictionaries*/</script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#intro">[[skip]]</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol viewBox="0 0 24 24" id="i-up"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-down"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-left"><path d="m15 6-6 6 6 6"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-right"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-out"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-person"><path d="M5 20v-1a7 5 0 0 1 14 0v1M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-share"><path d="m8.5 10.5 7-4m-7 7 7 4M9 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0M21 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0M21 19a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-menu"><path d="M3 7h18M3 17h18"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-close"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-pause"><path d="M9 6v12m6-12v12"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-play"><path d="M7 5v14l11-7z"/></symbol>
+      <symbol viewBox="0 0 24 24" id="i-copy"><path d="M10 9h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2ZM4 15H3V3h12v2"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="{{front}}#{{homeId}}" data-target="homeId" aria-label="LasFar"><svg class="monogram" viewBox="0 0 69 42" aria-hidden="true"><path fill="currentColor" d="M15 3h12L16 30h13l-4 10H0zm18 0h36l-5 10H29zm-6 15h31l-4 9H36l-5 13H18z"/><path fill="var(--accent)" d="M42 31h11l-4 9H38z"/></svg></a>
+      <nav id="navigation" data-label="navigation" aria-label="{{navigation}}">
+        <!--nav-->
+      </nav>
+      <div class="tools">
+        <button id="audio" class="wave" data-label="audio" aria-label="{{audio}}" aria-pressed="false">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </button>
+        <div class="languages" role="group" data-label="language" aria-label="{{language}}">
+          <a href="/en{{path}}" hreflang="en" lang="en" aria-label="English">EN</a>
+          <span aria-hidden="true">/</span>
+          <a href="/fr{{path}}" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+        </div>
+        <button id="share" class="circle" data-label="share" aria-label="{{share}}"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+        <button id="menu" data-label="menu" aria-label="{{menu}}" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <!--main-->
+  <footer class="wrap">
+    <span>© {{year}} LasFar</span>
+    <button id="motion" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>[[pause]]</span></button>
+    <a href="#top">[[top]] <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </footer>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <button class="circle" id="close" data-label="close" aria-label="{{close}}"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <h2 id="share-title">[[share]]</h2>
+    <input type="text" readonly aria-label="URL" value="https://lasfar.net/{{lang}}{{path}}">
+    <button id="copy" class="btn primary"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> [[copy]]</button>
+    <span id="feedback" role="status"></span>
+  </dialog>
+  <div class="sr" role="status" id="notice"></div>
+</body>
+</html>

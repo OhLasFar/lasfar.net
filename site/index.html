@@ -1,0 +1,105 @@
+  <main>
+    <div class="landing" id="home">
+      <span class="anchor" id="accueil"></span>
+      <div class="sky" aria-hidden="true">
+        <img src="/moon.webp" width="1672" height="941" alt="" fetchpriority="high" class="landscape on">
+        <div class="radiance"></div>
+        <canvas id="sparks"></canvas>
+      </div>
+      <div class="wrap stage">
+        <div id="intro">
+          <p class="eyebrow"><span class="stroke"></span>[[intro]]</p>
+          <h1><img src="/lasfar.webp" width="2172" height="724" fetchpriority="high" alt="LasFar"></h1>
+          <p class="roles">[[dev]]<i></i>[[creator]]<i></i>[[gamer]]</p>
+          <div class="actions">
+            <a class="btn primary" href="#{{projectsId}}" data-target="projectsId">[[work]] <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <a class="btn glass" href="#{{aboutId}}" data-target="aboutId"><svg class="icon" aria-hidden="true"><use href="#i-person"/></svg> [[me]]</a>
+          </div>
+        </div>
+        <div class="scenes" role="group" data-label="scenes" aria-label="{{scenes}}">
+          <span class="sr" aria-live="polite" id="scene-name">[[moon]]</span>
+          <span class="counter" aria-hidden="true"><b>01</b><span class="track"></span>03</span>
+          <button class="circle" id="prev" data-label="prev" aria-label="{{prev}}"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="circle" id="next" data-label="next" aria-label="{{next}}"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <section class="wrap social" id="liens" aria-labelledby="online">
+        <span class="anchor" id="links"></span>
+        <span class="anchor" id="social"></span>
+        <span class="anchor" id="affiliations"></span>
+        <h2 class="eyebrow" id="online"><span class="slashes" aria-hidden="true"></span>[[online]]</h2>
+        <div class="social-list">
+          <a class="glass" href="https://github.com/OhLasFar" target="_blank" rel="noopener">
+            <img src="/github.svg" alt="" width="26" height="26">
+            <span>GitHub<small>@OhLasFar</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+          <a class="glass" href="https://youtube.com/@LasFar" target="_blank" rel="noopener">
+            <img src="/youtube.svg" alt="" width="26" height="26">
+            <span>YouTube<small>@LasFar</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+          <a class="glass" href="https://twitch.tv/LasFar" target="_blank" rel="noopener">
+            <img src="/twitch.svg" alt="" width="26" height="26">
+            <span>Twitch<small>@LasFar</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+          <a class="glass" href="https://discord.gg/lasfar" target="_blank" rel="noopener">
+            <img src="/discord.svg" alt="" width="26" height="26">
+            <span>Discord<small>discord.gg/lasfar</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+          <a class="glass" href="https://x.com/LasFar" target="_blank" rel="noopener">
+            <img src="/x.svg" alt="" width="26" height="26">
+            <span>X<small>@LasFar</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+        </div>
+      </section>
+    </div>
+    <section class="collection wrap section" id="projets" aria-labelledby="project-title">
+      <span class="anchor" id="projects"></span>
+      <div class="collection-title reveal">
+        <h2 id="project-title"><span class="slashes"></span>[[selected]]</h2>
+        <a href="https://github.com/OhLasFar" target="_blank" rel="noopener"><img src="/github.svg" width="20" height="20" alt=""> GitHub <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+      <div class="showcase" data-active="pixtray">
+        <div class="entries">
+          <a class="entry reveal" data-item="pixtray" href="/{{lang}}/pixtray" data-route="pixtray">
+            <small>01</small>
+            <div><h3>PixTray</h3><p>[[pix]]</p></div>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+          <a class="entry reveal" data-item="zonelock" href="/{{lang}}/zonelock" data-route="zonelock">
+            <small>02</small>
+            <div><h3>ZoneLock</h3><p>[[zone]]</p></div>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+          <a class="entry reveal" data-item="dispattern" href="/{{lang}}/dispattern" data-route="dispattern">
+            <small>03</small>
+            <div><h3>Dispattern</h3><p>[[dis]]</p></div>
+            <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+          </a>
+        </div>
+        <a class="exhibit reveal" href="/{{lang}}/pixtray" data-route="pixtray" aria-label="PixTray">
+          <div class="artboard">
+            <div class="poster" data-item="pixtray"><img loading="lazy" src="/gate.webp" alt=""><div class="finder"><i></i><i></i><i></i><i></i></div></div>
+            <div class="poster" data-item="zonelock"><img loading="lazy" src="/drive.webp" alt=""><div class="division"></div></div>
+            <div class="poster" data-item="dispattern"><img loading="lazy" src="/dispattern-bg.webp" alt=""><img loading="lazy" src="/dispattern.webp" alt=""><img loading="lazy" src="/dispattern.svg" alt=""></div>
+          </div>
+        </a>
+      </div>
+      <!--extra-projects-->
+    </section>
+    <section class="studio section" id="profil" aria-labelledby="profile-title">
+      <span class="anchor" id="about"></span>
+      <div class="studio-art"><img src="/studio.webp" alt="" width="1672" height="941" loading="lazy"></div>
+      <div class="wrap">
+        <div class="story reveal">
+          <h2 id="profile-title">[[behind]]<em>.</em></h2>
+          <p>[[bio1]]</p><p>[[bio2]]</p>
+          <a href="https://x.com/LasFar" target="_blank" rel="noopener" class="btn glass"><img src="/x.svg" alt="" width="17" height="17">[[follow]] <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
